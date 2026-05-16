@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link href="img/isotipo2.ico"rel="icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba responsivo</title>
+    <style>
+        /*Computadora*/
+        body{
+            background-color: rgb(56, 85, 93);
+        }
+        .img{
+            display: inline-block;
+            width: 400px;
+            height: 500px;
+        }
+        @media (max-width: 768px) {
+            .img{
+            width: 100%;
+            }
+            body{
+                background-color: rgb(0, 0, 0);
+            }
+        }
+        @media (max-width: 480px) {
+            .img{
+            width: 100%;
+            }
+            body{
+                background-color: rgb(0, 0, 0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!--<a href="pruebaBoostrap.html">Ir a otro archivo</a>-->
+    <img src="img/HH5ey2cW4AgRwUL.jpg" class="img">
+    <img src="img/HH5ey2hW8AM9EDI.jpg" class="img">
+ 
+ 
+ 
+    <!--Break points CSS @media:
+        1024 – PC (1024 x 768px)
+        768 – Tablet (768px x 1024px)
+        480 – Celular (480px x 800px)
+    -->
+        
+</body>
+</html>
